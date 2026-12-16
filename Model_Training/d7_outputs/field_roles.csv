@@ -10,7 +10,6 @@ loan_amount_inr,model input
 savings_balance,model input
 employment_duration,model input
 emi_pct_of_income,model input
-marital_status,protected (fairness tests only)
 other_debtors_guarantors,model input
 years_at_current_residence,model input
 property_owned,model input
@@ -21,7 +20,7 @@ existing_credits_count,model input
 job_type,model input
 dependents_count,model input
 has_phone,model input
-gender,protected (fairness tests only)
+personal_status,protected (fairness tests only)
 age_band,protected (fairness tests only)
 foreign_worker,protected (fairness tests only)
 repayment_outcome,label

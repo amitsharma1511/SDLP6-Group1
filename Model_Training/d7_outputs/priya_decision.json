@@ -1,11 +1,17 @@
 {
   "applicant_id": "APP-PRIYA",
-  "p_bad": 0.39,
+  "p_bad": 0.231,
   "threshold": 0.17,
   "decision": "reject",
   "reasons": [
-    "Your credit history is short or shows past problems",
-    "Your EMI would take a large share of your income"
+    "Your current account balance is low.",
+    "You have been in your current job for less than four years."
   ],
-  "model_version": "pl-credit-v0.1"
+  "other_factors": [
+    "housing",
+    "property_owned",
+    "loan_purpose"
+  ],
+  "needs_review": false,
+  "model_version": "pl-credit-v0.2"
 }

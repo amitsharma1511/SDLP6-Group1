@@ -1,12 +1,65 @@
 {
-  "model_version": "pl-credit-v0.1",
+  "model_version": "pl-credit-v0.2",
+  "model_file": "pl-credit-v0.2_lr.joblib",
+  "dataset_version": "D3-v0.2",
+  "threshold_p_bad": 0.17,
+  "baseline": {
+    "encoded_mean": {
+      "num__loan_duration_months": -6.029517317986548e-17,
+      "num__loan_amount_inr": -1.8806155246250795e-17,
+      "ord__emi_pct_of_income": -9.763941347697095e-17,
+      "ord__years_at_current_residence": 4.7180354389716904e-17,
+      "ord__existing_credits_count": -1.3758187259099266e-16,
+      "ord__dependents_count": 6.070758886509028e-17,
+      "cat__checking_account_status_Rs 28,000 or more, or salary account for 1+ year": 0.3937592867756315,
+      "cat__checking_account_status_no current account": 0.2838038632986627,
+      "cat__checking_account_status_overdrawn (below Rs 0)": 0.26151560178306094,
+      "cat__credit_history_critical account / other loans elsewhere": 0.0475482912332838,
+      "cat__credit_history_existing loans repaid on time so far": 0.08915304606240713,
+      "cat__credit_history_no loans taken / all loans repaid on time": 0.5319465081723626,
+      "cat__credit_history_past delay in repayment": 0.04457652303120357,
+      "cat__loan_purpose_business": 0.010401188707280832,
+      "cat__loan_purpose_furniture/equipment": 0.29420505200594355,
+      "cat__loan_purpose_home appliances": 0.022288261515601784,
+      "cat__loan_purpose_new vehicle": 0.10549777117384844,
+      "cat__loan_purpose_other": 0.22288261515601784,
+      "cat__loan_purpose_repairs": 0.04903417533432392,
+      "cat__loan_purpose_retraining": 0.09361069836552749,
+      "cat__loan_purpose_used vehicle": 0.1827637444279346,
+      "cat__loan_purpose_vacation": 0.007429420505200594,
+      "cat__savings_balance_Rs 14,000 to under Rs 70,000": 0.06092124814264487,
+      "cat__savings_balance_Rs 70,000 to under Rs 1.40 lakh": 0.04903417533432392,
+      "cat__savings_balance_under Rs 14,000": 0.10549777117384844,
+      "cat__savings_balance_unknown / no savings account": 0.586924219910847,
+      "cat__employment_duration_4 to under 7 years": 0.1664190193164933,
+      "cat__employment_duration_7 years or more": 0.2704309063893016,
+      "cat__employment_duration_under 1 year": 0.16939078751857356,
+      "cat__employment_duration_unemployed": 0.0549777117384844,
+      "cat__other_debtors_guarantors_guarantor": 0.041604754829123326,
+      "cat__other_debtors_guarantors_none": 0.9153046062407132,
+      "cat__property_owned_no property / unknown": 0.25705794947994054,
+      "cat__property_owned_owns car or other asset": 0.24665676077265974,
+      "cat__property_owned_owns land/house": 0.15453194650817237,
+      "cat__other_loans_with_bank": 0.14710252600297177,
+      "cat__other_loans_with_none": 0.8112927191679049,
+      "cat__housing_owned": 0.11441307578008915,
+      "cat__housing_rented": 0.711738484398217,
+      "cat__job_type_skilled employee": 0.6389301634472511,
+      "cat__job_type_unemployed/unskilled non-resident": 0.020802377414561663,
+      "cat__job_type_unskilled resident": 0.1961367013372957,
+      "cat__has_phone_yes": 0.4026745913818722
+    },
+    "number_mean": {
+      "loan_duration_months": 20.830609212481427,
+      "loan_amount_inr": 464913.8187221397
+    }
+  },
   "champion": "logistic regression",
   "owner": "Amit (Modelling lead)",
-  "trained_on": "2026-12-04",
+  "trained_on": "2026-12-16",
   "seed": 42,
   "data_file": "india_credit_data_derived_from_uci_statlog_german_credit_data.csv",
-  "data_sha256": "1364f33d9237a11328a5ec231e2dac9ec4e80ab64206713d6733b18467e30b21",
-  "dataset_version": "D3-v0.1",
+  "data_sha256": "a9610316d3a1a95cfd36dcbe2e9a41d4f486be2149794b594da97fd513a484b4",
   "rows_used": 962,
   "excluded_no_consent": 38,
   "features": [
@@ -29,8 +82,7 @@
     "has_phone"
   ],
   "excluded_protected": [
-    "gender",
-    "marital_status",
+    "personal_status",
     "age",
     "age_band",
     "foreign_worker"
@@ -47,9 +99,8 @@
     "is_test_record",
     "dataset_version"
   ],
-  "threshold_p_bad": 0.17,
   "lr_params": {
-    "model__C": 3
+    "model__C": 0.3
   },
   "gb_params": {
     "model__learning_rate": 0.1,
@@ -58,8 +109,8 @@
     "model__subsample": 0.8
   },
   "cv_auc": {
-    "lr": 0.777,
-    "gb": 0.795
+    "lr": 0.779,
+    "gb": 0.796
   },
   "library_versions": {
     "scikit-learn": "1.9.1",

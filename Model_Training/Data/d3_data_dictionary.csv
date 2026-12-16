@@ -1,29 +1,28 @@
 field,description,type,allowed_values,source,real_or_synthetic,personal_data
 applicant_id,Unique applicant reference,string,APP100000+; APP-PRIYA,synthetic,synthetic,yes (identifier)
-full_name,Fake name matched to gender,string,Faker en_IN,synthetic,synthetic,yes
+full_name,"Fake name, random and unrelated to any other field",string,Faker en_IN,synthetic,synthetic,yes
 phone_number,Fake phone number,string,Faker en_IN,synthetic,synthetic,yes
 checking_account_status,Current account balance band (rupees),category,4 bands incl. no account,UCI A1,real (converted),no
 loan_duration_months,Loan term in months,int,4-72,UCI A2,real,no
 credit_history,Past repayment behaviour,category,5 values,UCI A3,real,no
-loan_purpose,Reason for loan,category,11 values,UCI A4,real,no
+loan_purpose,Reason for loan,category,10 values (education never occurs),UCI A4,real,no
 loan_amount_inr,Loan amount in rupees (see conversion rule),int,">0, nearest Rs 1,000",UCI A5,real (converted),no
 savings_balance,Savings balance band (rupees),category,5 values incl. unknown,UCI A6,real (converted),no
 employment_duration,Time in current employment,category,5 values,UCI A7,real,no
-emi_pct_of_income,Instalment as share of income (1 low to 4 high),int,1-4,UCI A8,real,no
-marital_status,Marital status (from personal status field),category,4 values,UCI A9,real,yes (sensitive)
+emi_pct_of_income,Instalment as share of income,category,under 20% / 20-25% / 25-35% / 35% or more,UCI A8,real,no
 other_debtors_guarantors,Co-applicant or guarantor,category,none/co-applicant/guarantor,UCI A10,real,no
-years_at_current_residence,Years at current residence,int,1-4,UCI A11,real,no
+years_at_current_residence,Time at current residence,category,4 bands,UCI A11,real,no
 property_owned,Main asset held,category,4 values,UCI A12,real,no
 age,Age in years,int,19-75,UCI A13,real,yes
 other_loans_with,Other instalment loans with,category,bank/NBFC-store/none,UCI A14,real,no
 housing,Housing situation,category,rented/owned/free,UCI A15,real,no
-existing_credits_count,Number of existing credits,int,1-4,UCI A16,real,no
+existing_credits_count,"Loans at this lender, including this one",category,1 / 2-3 / 4-5 / 6+,UCI A16,real,no
 job_type,Job skill level,category,4 values,UCI A17,real,no
-dependents_count,People liable for maintenance,int,1-2,UCI A18,real,no
-has_phone,Has a registered phone,bool,True/False,UCI A19,real,no
-gender,"Derived: A92 = female, A91/A93/A94 = male",category,female/male,UCI A9,real (derived),yes (sensitive)
+dependents_count,People financially dependent on the applicant,category,0 to 2 / 3 or more,UCI A18,real,no
+has_phone,Has a registered phone,category,yes/no,UCI A19,real,no
+personal_status,Sex and marital status combined. Gender cannot be recovered: one code covers non-single women and single men,category,4 values,UCI A9,real,yes (sensitive)
 age_band,Derived from age,category,under 25 / 25 to 40 / over 40,UCI A13,real (derived),yes
-foreign_worker,Derived: A201 = True,bool,True/False,UCI A20,real (derived),yes (sensitive)
+foreign_worker,Derived: A202 = True,bool,True/False,UCI A20,real (derived),yes (sensitive)
 repayment_outcome,Historical outcome label (UCI class 1/2),category,good/bad,UCI class,real,no
 consent_credit_assessment,Consent to credit assessment (97% True),bool,True/False,synthetic,synthetic,yes (consent record)
 consent_marketing,Consent to marketing (40% True),bool,True/False,synthetic,synthetic,yes (consent record)
@@ -31,5 +30,5 @@ lsp_source,Lending service provider that sourced applicant,category,LSP_A-LSP_D,
 application_timestamp,"Application time, Jan-Mar 2026",datetime,YYYY-MM-DD HH:MM:SS,synthetic,synthetic,no
 region_tag,Region type (35/40/25 split),category,metro/urban/rural,synthetic,synthetic,no
 is_test_record,True only for Priya,bool,True/False,synthetic,synthetic,no
-dataset_version,Build version,string,D3-v0.1,synthetic,synthetic,no
+dataset_version,Build version,string,D3-v0.2,synthetic,synthetic,no
 (rule) currency conversion,"Rs = DM x 140 (nominal Rs 20/DM in 1994 x 7 CPI scaling), rounded to Rs 1,000",,,assumption,,

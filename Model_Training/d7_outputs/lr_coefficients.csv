@@ -1,44 +1,44 @@
 feature,coefficient
-credit_history = critical: other loans elsewhere,-1.9145075099686704
-checking_account_status = no current/savings-type account,-1.447039809005464
-credit_history = past delay in repayment,-1.3603257908598865
-credit_history = existing loans repaid on time so far,-1.2294877382739857
-"savings_balance = under Rs 14,000",1.0925791894314378
-other_debtors_guarantors = guarantor,-1.0616574441047977
-employment_duration = 4 to under 7 years,-1.0337287198692235
-loan_purpose = education,0.9595376460527688
-housing = rented,0.9434308676255977
-"savings_balance = Rs 14,000 to under Rs 70,000",0.883861532613767
-loan_purpose = repairs,0.8461120277784918
-loan_purpose = new vehicle,0.839091419520854
-"savings_balance = Rs 70,000 to under Rs 1.40 lakh",0.8153366824120479
-loan_purpose = used vehicle,-0.7503081025100741
-loan_purpose = home appliances,0.7433140803991
-credit_history = no loans taken / all repaid on time,-0.5048215941895584
-housing = owned,0.482355899316825
-loan_duration_months,0.4261795067017575
-loan_purpose = other,-0.41594373649199745
-employment_duration = under 1 year,0.36582068374402676
-property_owned = no property / unknown,0.35668351626065914
-"checking_account_status = Rs 28,000 or more",-0.34970855747349666
-emi_pct_of_income,0.31812583755477936
-other_debtors_guarantors = none,-0.3130307459169885
-loan_amount_inr,0.303270133334225
-savings_balance = unknown / no savings account,0.28478957049274384
-employment_duration = unemployed,0.2791093182414288
-property_owned = owns car or other asset,-0.26009524152976193
-property_owned = owns land/house,-0.2523635168979037
-job_type = unemployed/unskilled non-resident,-0.24505812838018834
-loan_purpose = furniture/equipment,0.22160813992131523
-employment_duration = 7 years or more,-0.21925757440979265
-checking_account_status = overdrawn (below Rs 0),0.17410222036826029
-other_loans_with = none,-0.14874197915668855
-loan_purpose = retraining,-0.13449886486315213
-existing_credits_count,0.1196165054416656
-loan_purpose = business,0.11527735327957023
-job_type = skilled employee,-0.10499500316561391
-has_phone = True,-0.07390880167612207
-other_loans_with = bank,0.07014738582251212
-job_type = unskilled resident,-0.04791182476827229
-years_at_current_residence,0.011352242495073534
-dependents_count,-0.002647985647499857
+credit_history = critical account / other loans elsewhere,1.0785541688161895
+"checking_account_status = Rs 28,000 or more, or salary account for 1+ year",-0.9459717791169321
+loan_purpose = new vehicle,-0.7760034182844272
+employment_duration = 4 to under 7 years,-0.7603643303840776
+credit_history = past delay in repayment,0.664208484393738
+savings_balance = unknown / no savings account,0.5818289946774045
+checking_account_status = no current account,0.5521688939470454
+loan_purpose = other,0.4659708987330854
+other_debtors_guarantors = guarantor,-0.46070474241243115
+housing = owned,-0.4291890594591985
+"savings_balance = under Rs 14,000",0.42170646818092744
+loan_purpose = repairs,0.41261100359313785
+checking_account_status = overdrawn (below Rs 0),0.3849780542587975
+employment_duration = under 1 year,0.3772725547443584
+loan_duration_months,0.37579366594078545
+housing = rented,-0.3490159489729747
+"savings_balance = Rs 70,000 to under Rs 1.40 lakh",-0.3197213744708011
+loan_purpose = furniture/equipment,-0.3109278713900964
+loan_purpose = home appliances,0.28979198527419214
+property_owned = owns land/house,0.2802605705026925
+credit_history = no loans taken / all loans repaid on time,0.2798444905190585
+emi_pct_of_income,0.2736885855860714
+loan_amount_inr,0.25533009679567853
+employment_duration = 7 years or more,-0.19852386714779482
+employment_duration = unemployed,0.18214708689342424
+"savings_balance = Rs 14,000 to under Rs 70,000",0.1760855626819126
+loan_purpose = business,-0.16425838952758512
+other_loans_with = none,-0.1590310235429541
+credit_history = existing loans repaid on time so far,0.15794680178081402
+property_owned = owns car or other asset,0.13709223857180342
+has_phone = yes,-0.09034811904140955
+property_owned = no property / unknown,-0.08772603844333046
+loan_purpose = vacation,-0.08293992583099369
+job_type = skilled employee,-0.06875920438946388
+other_loans_with = bank,0.06788943015711807
+other_debtors_guarantors = none,-0.05848592222858665
+job_type = unemployed/unskilled non-resident,-0.0509657769990643
+loan_purpose = retraining,-0.0455247591518293
+loan_purpose = used vehicle,-0.03718500087269913
+existing_credits_count,0.03593893433339088
+dependents_count,-0.01554787488372918
+job_type = unskilled resident,-0.013473673300563226
+years_at_current_residence,-0.008218241199686485

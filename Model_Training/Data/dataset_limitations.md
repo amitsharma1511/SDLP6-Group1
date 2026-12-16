@@ -1,7 +1,11 @@
 # D3 limitations
-- Source is 1,000 loans from Germany, 1994; behaviour and base rates differ from India today.
-- Small sample: subgroup results (e.g. women, over 40, foreign workers) are noisy.
+- Source is 1,000 loans from southern Germany in the 1970s; behaviour and base rates differ from India today.
+- The sample was enriched with bad loans: 30% bad is far above a normal loan book.
+- Small sample: subgroup results (e.g. under 25, foreign workers) are noisy.
 - Rupee amounts use an assumed rule (DM x 140), not a market fact.
-- Gender comes from a combined personal-status field; only A92 is female, so it is approximate.
+- **Code meanings were corrected in D3-v0.2.** The table published with the Statlog data is wrong for many fields; we use the corrected one (Groemping 2019, UCI dataset 573). Do not use labels from D3-v0.1.
+- A few rows (about 35 of 1,000) differ from the corrected UCI file in other_loans_with, foreign_worker or housing. The original values are kept.
+- Gender cannot be recovered: one code covers both non-single women and single men. No gender fairness result can be drawn from this data.
+- Higher EMI share goes with lower risk in this sample, against business sense. Do not use it as a reason given to a customer.
 - Names, phones, consents, LSP, timestamps and regions are synthetic and unrelated to outcomes.
-- Priya is a constructed test record, not a real applicant.
+- Priya is a constructed test record, not a real applicant; her repayment outcome is a placeholder.
